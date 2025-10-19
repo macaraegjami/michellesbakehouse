@@ -4,13 +4,13 @@ const Testimonials = () => {
   return (
     <section className="py-16 px-4 bg-pink-100">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-3xl font-bold text-center text-pink-600 mb-4">What Our Customers Say</h2>
+        <h2 className="text-3xl font-bold text-center text-[#a63a50] mb-4">What Our Customers Say</h2>
         <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
           Hearing wonderful feedback from customers and students is what motivates us daily to create exceptional experiences
         </p>
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {/* Testimonial 1 */}
+         
           <div className="bg-white p-8 rounded-lg shadow-lg">
             <div className="flex items-center mb-4">
               <div className="flex text-yellow-400">
@@ -25,8 +25,8 @@ const Testimonials = () => {
               "The cake was the centerpiece of our wedding! Michelle's attention to detail and artistic vision exceeded all our expectations. Every guest was amazed by both the beauty and taste."
             </p>
             <div className="flex items-center">
-              <div className="w-12 h-12 bg-pink-200 rounded-full flex items-center justify-center">
-                <span className="text-pink-600 font-bold">S</span>
+              <div className="w-12 h-12 bg-[#f4c2c2] rounded-full flex items-center justify-center">
+                <span className="text-[#a63a50] font-bold">S</span>
               </div>
               <div className="ml-4">
                 <h4 className="font-semibold text-gray-800">Sarah M.</h4>
@@ -50,8 +50,8 @@ const Testimonials = () => {
               "Loved their tutorials! I baked my first layered cake following Michelle's step-by-step videos. The quality supplies from their store made all the difference. Highly recommended!"
             </p>
             <div className="flex items-center">
-              <div className="w-12 h-12 bg-pink-200 rounded-full flex items-center justify-center">
-                <span className="text-pink-600 font-bold">J</span>
+              <div className="w-12 h-12 bg-[#f4c2c2] rounded-full flex items-center justify-center">
+                <span className="text-[#a63a50] font-bold">J</span>
               </div>
               <div className="ml-4">
                 <h4 className="font-semibold text-gray-800">James R.</h4>
@@ -62,7 +62,7 @@ const Testimonials = () => {
         </div>
         
         <div className="text-center mt-12">
-          <button className="bg-pink-500 text-white px-8 py-3 rounded-lg hover:bg-pink-600 transition duration-300 font-semibold">
+          <button className="bg-[#ba6e6e] text-white px-8 py-3 rounded-lg hover:bg-[#a63a50] transition duration-300 font-semibold">
             Check Our Reviews →
           </button>
         </div>

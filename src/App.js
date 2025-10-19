@@ -16,8 +16,6 @@ function App() {
         return <HomePage />;
       case 'our-story':
         return <OurStoryPage />;
-      case 'services':
-        return <HomePage />; // Services is part of home page
       case 'cakes':
         return <CakesAndSuppliesPage />; // Cakes and supplies page
       case 'tutorials':

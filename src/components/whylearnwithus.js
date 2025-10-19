@@ -8,7 +8,7 @@ const WhyLearnWithUs = () => {
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
           {/* Easy to follow guides */}
-          <div className="bg-[#f0e7d8] p-6 rounded-lg shadow-md text-center border border-[#ab9ba6]/20">
+          <div className=" p-6 rounded-lg shadow-md text-center border border-[#ab9ba6]/20">
             <div className="w-16 h-16 bg-[#ab9ba6]/30 rounded-full flex items-center justify-center mx-auto mb-4">
               <svg className="w-8 h-8 text-[#a63a50]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />

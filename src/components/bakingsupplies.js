@@ -17,7 +17,7 @@ const BakingSupplies = () => {
           <div className="bg-[#f0e7d8] rounded-lg shadow-md overflow-hidden border border-[#ab9ba6]/20">
             <div className="h-32 md:h-48 bg-gradient-to-br from-[#ab9ba6]/30 to-[#ba6e6e]/30 flex items-center justify-center">
               <img 
-                src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" 
+                src="https://i.pinimg.com/736x/bb/5f/70/bb5f70f103a6b2d001da0dab93e4f8dd.jpg" 
                 alt="Professional whisk" 
                 className="w-full h-full object-cover"
               />
@@ -35,7 +35,7 @@ const BakingSupplies = () => {
           <div className="bg-[#f0e7d8] rounded-lg shadow-md overflow-hidden border border-[#ab9ba6]/20">
             <div className="h-32 md:h-48 bg-gradient-to-br from-[#ab9ba6]/30 to-[#ba6e6e]/30 flex items-center justify-center">
               <img 
-                src="https://images.unsplash.com/photo-1556909010-4eef382f6c4d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" 
+                src="https://i.pinimg.com/736x/62/33/4c/62334c4030901aedd393e36f06bb9a6e.jpg" 
                 alt="Measuring cups set" 
                 className="w-full h-full object-cover"
               />
@@ -53,7 +53,7 @@ const BakingSupplies = () => {
           <div className="bg-[#f0e7d8] rounded-lg shadow-md overflow-hidden border border-[#ab9ba6]/20">
             <div className="h-32 md:h-48 bg-gradient-to-br from-[#ab9ba6]/30 to-[#ba6e6e]/30 flex items-center justify-center">
               <img 
-                src="https://images.unsplash.com/photo-1556909114-14c9e9b2d1b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" 
+                src="https://i.pinimg.com/1200x/29/31/3f/29313fa9238a8fbb777035a7548e73fa.jpg" 
                 alt="Baking mittens" 
                 className="w-full h-full object-cover"
               />
@@ -71,7 +71,7 @@ const BakingSupplies = () => {
           <div className="bg-[#f0e7d8] rounded-lg shadow-md overflow-hidden border border-[#ab9ba6]/20">
             <div className="h-32 md:h-48 bg-gradient-to-br from-[#ab9ba6]/30 to-[#ba6e6e]/30 flex items-center justify-center">
               <img 
-                src="https://images.unsplash.com/photo-1556909010-f2a74eef3c19?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" 
+                src="https://i.pinimg.com/1200x/56/0a/f3/560af382ce66b81e1efea6dba1514c01.jpg" 
                 alt="Dough cutter" 
                 className="w-full h-full object-cover"
               />
@@ -89,7 +89,7 @@ const BakingSupplies = () => {
           <div className="bg-[#f0e7d8] rounded-lg shadow-md overflow-hidden border border-[#ab9ba6]/20">
             <div className="h-32 md:h-48 bg-gradient-to-br from-[#ab9ba6]/30 to-[#ba6e6e]/30 flex items-center justify-center">
               <img 
-                src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" 
+                src="https://i.pinimg.com/736x/21/6a/13/216a13177ec59d4998165dcfe499fb2a.jpg" 
                 alt="Pizza cutter" 
                 className="w-full h-full object-cover"
               />
@@ -107,7 +107,7 @@ const BakingSupplies = () => {
           <div className="bg-[#f0e7d8] rounded-lg shadow-md overflow-hidden border border-[#ab9ba6]/20">
             <div className="h-32 md:h-48 bg-gradient-to-br from-[#ab9ba6]/30 to-[#ba6e6e]/30 flex items-center justify-center">
               <img 
-                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" 
+                src="https://i.pinimg.com/1200x/0e/05/d0/0e05d0742e2c9351ea69bdd5d5950e7d.jpg" 
                 alt="KitchenAid hand mixer" 
                 className="w-full h-full object-cover"
               />

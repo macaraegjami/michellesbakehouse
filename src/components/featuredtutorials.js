@@ -11,7 +11,7 @@ const FeaturedTutorials = () => {
           <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-[#ab9ba6]/20">
             <div className="h-64 bg-gradient-to-br from-[#ab9ba6]/30 to-[#ba6e6e]/30 flex items-center justify-center overflow-hidden">
               <img 
-                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                src="https://i.pinimg.com/1200x/5d/58/46/5d5846ac0b298b62d60d69166158a511.jpg" 
                 alt="Perfect Sponge Cake Tutorial" 
                 className="w-full h-full object-cover"
               />
@@ -33,7 +33,7 @@ const FeaturedTutorials = () => {
           <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-[#ab9ba6]/20">
             <div className="h-64 bg-gradient-to-br from-[#ab9ba6]/30 to-[#ba6e6e]/30 flex items-center justify-center overflow-hidden">
               <img 
-                src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                src="https://i.pinimg.com/736x/04/9c/3b/049c3b82a60e5cc92026a34b67b139e8.jpg" 
                 alt="Frosting Decoration Tutorial" 
                 className="w-full h-full object-cover"
               />

@@ -33,7 +33,7 @@ const WhatsNew = () => {
           {/* Graham Brownie Cake */}
           <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-[#ab9ba6]/20">
             <div className="h-48 bg-[#ab9ba6]/20 flex items-center justify-center overflow-hidden">
-              <img src={Cake3} alt="Graham Brownie Cake" className="w-full h-full object-cover"/>
+              <img src="https://i.pinimg.com/1200x/d2/1e/28/d21e2838568a21d2a0c24bd3cdfa3e44.jpg" alt="Graham Brownie Cake" className="w-full h-full object-cover"/>
             </div>
             <div className="p-6">
               <h3 className="text-xl font-semibold text-[#a63a50] mb-2">Graham Brownie Cake</h3>
@@ -50,7 +50,7 @@ const WhatsNew = () => {
           {/* Almond Cake */}
           <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-[#ab9ba6]/20">
             <div className="h-48 bg-[#ab9ba6]/20 flex items-center justify-center overflow-hidden">
-              <img src={Cake3} alt="Almond Cake" className="w-full h-full object-cover"/>
+              <img src="https://i.pinimg.com/1200x/79/62/a4/7962a4ffed5bb05f8f0c78b259b71e1a.jpg" alt="Almond Cake" className="w-full h-full object-cover"/>
             </div>
             <div className="p-6">
               <h3 className="text-xl font-semibold text-[#a63a50] mb-2">Almond Cake</h3>
@@ -67,7 +67,7 @@ const WhatsNew = () => {
           {/* Strawberry Roll Cake */}
           <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-[#ab9ba6]/20">
             <div className="h-48 bg-[#ab9ba6]/20 flex items-center justify-center overflow-hidden">
-              <img src={Cake3} alt="Strawberry Roll Cake" className="w-full h-full object-cover"/>
+              <img src="https://i.pinimg.com/736x/19/d2/20/19d2209e78d99ffa3bfecc1656cef7f0.jpg" alt="Strawberry Roll Cake" className="w-full h-full object-cover"/>
             </div>
             <div className="p-6">
               <h3 className="text-xl font-semibold text-[#a63a50] mb-2">Strawberry Roll Cake</h3>
@@ -84,7 +84,7 @@ const WhatsNew = () => {
           {/* Custom Barbie Cake */}
           <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-[#ab9ba6]/20">
             <div className="h-48 bg-[#ab9ba6]/20 flex items-center justify-center overflow-hidden">
-              <img src={Cake3} alt="Custom Barbie Cake" className="w-full h-full object-cover"/>
+              <img src="https://i.pinimg.com/736x/fa/18/e7/fa18e74a47e68953efd3f031ad17101b.jpg" alt="Custom Barbie Cake" className="w-full h-full object-cover"/>
             </div>
             <div className="p-6">
               <h3 className="text-xl font-semibold text-[#a63a50] mb-2">Custom Barbie Cake</h3>
@@ -101,7 +101,7 @@ const WhatsNew = () => {
           {/* 3-Tier Wedding Cake */}
           <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-[#ab9ba6]/20">
             <div className="h-48 bg-[#ab9ba6]/20 flex items-center justify-center overflow-hidden">
-              <img src={Cake3} alt="3-Tier Wedding Cake" className="w-full h-full object-cover"/>
+              <img src="https://i.pinimg.com/736x/45/27/77/452777ec979803aec523e38690e3f77b.jpg" alt="3-Tier Wedding Cake" className="w-full h-full object-cover"/>
             </div>
             <div className="p-6">
               <h3 className="text-xl font-semibold text-[#a63a50] mb-2">3-Tier Wedding Cake</h3>

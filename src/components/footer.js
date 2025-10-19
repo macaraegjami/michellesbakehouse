@@ -1,5 +1,10 @@
 import React from 'react';
-import IconLogo from '../assets/icon logo.png';
+import igpost1 from '../assets/igpost1.jpg';
+import igpost2 from '../assets/igpost2.jpg';
+import igpost3 from '../assets/igpost3.jpg';
+import igpost4 from '../assets/igpost4.jpg';
+// import IconLogo from '../assets/icon logo.png';
+import GreyLogo from '../assets/grey logo.png';
 
 const Footer = () => {
   return (
@@ -10,14 +15,14 @@ const Footer = () => {
           <div className="text-center lg:text-left">
             <div className="flex items-center justify-center lg:justify-start mb-4">
               <img 
-                src={IconLogo} 
+                src={GreyLogo} 
                 alt="Michelle's Bakehouse" 
-                className="w-16 h-16 mr-3"
+                className="w-20 h-20 mr-3" // Adjusted size to better fit the footer
               />
-              <div>
+              {/* <div>
                 <h3 className="text-xl font-bold">Michelle's</h3>
                 <p className="text-gray-300 text-sm">bakehouse</p>
-              </div>
+              </div> */}
             </div>
             
             {/* Social Media Icons */}
@@ -58,28 +63,28 @@ const Footer = () => {
             <div className="grid grid-cols-2 gap-2 max-w-xs mx-auto lg:mx-0">
               <div className="aspect-square bg-gray-600 rounded-lg overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" 
+                  src={igpost1} 
                   alt="Instagram post" 
                   className="w-full h-full object-cover hover:opacity-80 transition duration-300"
                 />
               </div>
               <div className="aspect-square bg-gray-600 rounded-lg overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" 
+                  src={igpost2} 
                   alt="Instagram post" 
                   className="w-full h-full object-cover hover:opacity-80 transition duration-300"
                 />
               </div>
               <div className="aspect-square bg-gray-600 rounded-lg overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1556909010-f2a74eef3c19?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" 
+                  src={igpost3} 
                   alt="Instagram post" 
                   className="w-full h-full object-cover hover:opacity-80 transition duration-300"
                 />
               </div>
               <div className="aspect-square bg-gray-600 rounded-lg overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1556909114-4eef382f6c4d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" 
+                  src={igpost4} 
                   alt="Instagram post" 
                   className="w-full h-full object-cover hover:opacity-80 transition duration-300"
                 />

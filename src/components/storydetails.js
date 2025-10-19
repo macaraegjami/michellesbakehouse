@@ -12,12 +12,12 @@ const StoryDetails = () => {
               <img 
                 src={IconLogo} 
                 alt="Michelle's Bakehouse Icon" 
-                className="w-20 h-20 mr-4"
+                className="w-50 h-40 mr-4"
               />
-              <div>
+              {/* <div>
                 <h2 className="text-3xl font-bold text-[#a63a50]">Michelle's</h2>
                 <p className="text-lg text-[#a1674a]">bakehouse</p>
-              </div>
+              </div> */}
             </div>
           </div>
           

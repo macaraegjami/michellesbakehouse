@@ -4,14 +4,14 @@ const OurValues = () => {
   return (
     <section className="py-16 px-4 bg-pink-50">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-2xl md:text-3xl font-bold text-center text-pink-600 mb-8 md:mb-12">Our Values</h2>
+        <h2 className="text-2xl md:text-3xl font-bold text-center text-[#a63a50] mb-8 md:mb-12">Our Values</h2>
         
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8">
-          {/* Creativity */}
+          
           <div className="bg-white rounded-lg shadow-lg overflow-hidden">
             <div className="h-48 bg-gradient-to-br from-orange-200 to-orange-300 flex items-center justify-center">
               <img 
-                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                src="https://i.pinimg.com/736x/5f/ab/8a/5fab8a251f4fbc2c26c2c9f220c74036.jpg" 
                 alt="Creative cake design" 
                 className="w-full h-full object-cover"
               />
@@ -24,11 +24,11 @@ const OurValues = () => {
             </div>
           </div>
           
-          {/* Quality */}
+          
           <div className="bg-white rounded-lg shadow-lg overflow-hidden">
             <div className="h-48 bg-gradient-to-br from-amber-200 to-amber-300 flex items-center justify-center">
               <img 
-                src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                src="https://i.pinimg.com/736x/6b/75/c8/6b75c8f92cb1356e6d2ab7a0030138dc.jpg" 
                 alt="Quality ingredients" 
                 className="w-full h-full object-cover"
               />
@@ -45,7 +45,7 @@ const OurValues = () => {
           <div className="bg-white rounded-lg shadow-lg overflow-hidden">
             <div className="h-48 bg-gradient-to-br from-green-200 to-green-300 flex items-center justify-center">
               <img 
-                src="https://images.unsplash.com/photo-1556909114-14c9e9b2d1b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                src="https://i.pinimg.com/736x/01/2a/63/012a63bb99b80274f45cd30b9b673a68.jpg" 
                 alt="Baking supplies" 
                 className="w-full h-full object-cover"
               />
@@ -62,7 +62,7 @@ const OurValues = () => {
           <div className="bg-white rounded-lg shadow-lg overflow-hidden">
             <div className="h-48 bg-gradient-to-br from-purple-200 to-purple-300 flex items-center justify-center">
               <img 
-                src="https://images.unsplash.com/photo-1556909010-f2a74eef3c19?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                src="https://i.pinimg.com/736x/94/fa/8c/94fa8c9830f7848372b3d5fb97e65020.jpg" 
                 alt="Learning and teaching" 
                 className="w-full h-full object-cover"
               />
